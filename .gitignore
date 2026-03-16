@@ -1,0 +1,4 @@
+bin/
+results/gem5/
+*.o
+*.out
